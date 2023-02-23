@@ -11,7 +11,7 @@ ArrayOfMultiples(12, 10) ➞ [12, 24, 36, 48, 60, 72, 84, 96, 108, 120]
 ***
 
 
-## Return the Index of All Capital Letters
+# Return the Index of All Capital Letters
 
 Create a function that takes a single string as an argument and returns an ordered array containing the indices of all capital letters in the string.
 
@@ -28,7 +28,7 @@ IndexOfCapitals("sUn") ➞ [1]
 
 ***
 
-## Return the Middle Character(s) of a String
+# Return the Middle Character(s) of a String
 
 Create a function that takes a string and returns the middle character(s). If the word's length is odd, return the middle character. If the word's length is even, return the middle two characters.
 
@@ -40,7 +40,7 @@ GetMiddle("middle") ➞ "dd"
 
 ***
 
-## Check if a Number is a Palindrome
+# Check if a Number is a Palindrome
 
 Create a function that returns true if a number is a palindrome.
 
