@@ -8,6 +8,8 @@ ArrayOfMultiples(7, 5) ➞ [7, 14, 21, 28, 35]
 ArrayOfMultiples(12, 10) ➞ [12, 24, 36, 48, 60, 72, 84, 96, 108, 120]
 
 
+***
+
 
 ## Return the Index of All Capital Letters
 
@@ -22,3 +24,17 @@ IndexOfCapitals("determine") ➞ []
 IndexOfCapitals("STRIKE") ➞ [0, 1, 2, 3, 4, 5]
 
 IndexOfCapitals("sUn") ➞ [1]
+
+
+***
+
+## Return the Middle Character(s) of a String
+
+Create a function that takes a string and returns the middle character(s). If the word's length is odd, return the middle character. If the word's length is even, return the middle two characters.
+
+### Examples
+
+GetMiddle("testing") ➞ "t"
+
+GetMiddle("middle") ➞ "dd"
+
